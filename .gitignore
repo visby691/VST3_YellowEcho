@@ -1,0 +1,13 @@
+# JUCE / Visual Studio
+Builds/
+JuceLibraryCode/
+*.user
+*.suo
+
+# WebView
+webview/node_modules/
+webview/dist/
+
+# OS
+.DS_Store
+Thumbs.db
